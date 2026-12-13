@@ -1,1 +1,2 @@
 Admin makes changes to the Application.
+Manages the database
