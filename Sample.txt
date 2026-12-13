@@ -1,3 +1,5 @@
 This is a Sample File
 
 Creating new lines of code.
+
+Closing the connection
