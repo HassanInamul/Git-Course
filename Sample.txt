@@ -1,3 +1,6 @@
 This is a Sample File
 
 Creating new lines of code.
+
+Create the Avatar.
+Log in and Log out.
